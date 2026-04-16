@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Course - Personal Course Organizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Personal Course Organizer</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="courses.html">My Courses</a>
+        <a href="add-course.html">Add Course</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <main>
+        <section class="form-container">
+            <h2>Add New Course</h2>
+            <p>Please fill in the details below to add a new course to your list.</p>
+            
+            <form>
+                <div class="form-group">
+                    <label for="courseName">Course Name:</label>
+                    <input type="text" id="courseName" name="courseName" placeholder="e.g. Graphic Design" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="instructor">Instructor:</label>
+                    <input type="text" id="instructor" name="instructor" placeholder="Enter instructor name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="creditHours">Credit Hours:</label>
+                    <input type="number" id="creditHours" name="creditHours" placeholder="e.g. 3" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Notes:</label>
+                    <textarea id="notes" name="notes" rows="4" placeholder="Any additional notes..."></textarea>
+                </div>
+
+                <button type="submit">Add Course</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Personal Course Organizer | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
